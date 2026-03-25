@@ -1,0 +1,20 @@
+# Generated output
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+.cache/
+.pytest_cache/
+
+# Environment / secrets
+.env
+
+# IDE / tools
+.claude/
+.DS_Store

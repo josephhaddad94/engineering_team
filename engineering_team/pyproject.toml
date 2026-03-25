@@ -1,0 +1,20 @@
+[project]
+name = "engineering_team"
+version = "0.1.0"
+description = "engineering_team using crewAI"
+authors = [{ name = "Joseph Haddad", email = "josephhaddad94@gmail.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[anthropic,tools]==1.11.1",
+    "gradio>=6.10.0",
+]
+
+[project.scripts]
+engineering_team = "engineering_team.gradio_ui:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
